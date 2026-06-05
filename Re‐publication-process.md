@@ -18,7 +18,6 @@ we can use non-public add-ons like npsol. The release-candidate does not
 have mmacos, and pymacos is behind a little bit, but otherwise I've kept
 up with bug fixes. It's releasable! But no problem if you all prefer
 opt-dev.
-
 Let me know and I'll stop updating release-candidate. I'll move
 new-optimizer work to a new branch anyways.
 
