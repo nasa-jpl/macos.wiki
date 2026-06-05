@@ -20,7 +20,12 @@ My general approach is to test this procedure on a mirrored copy of the repo bef
 5.
 
 
-
+## Making a copy of the source code to give to C. Roske
+1. Check out opt-dev
+2. Remove npsol directory
+3. Remove PLAN.md, CLAUDE.md, docs/Archive, ZGD_test_files
+4. Send to Roske
+5. Create `roske` branch and hang on to this for debugging purposes
  
 
 
