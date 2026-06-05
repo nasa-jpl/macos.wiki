@@ -1,4 +1,4 @@
-This is the email from Carl on 6/2:
+This is the email from Carl on 6/2/26:
 
 Luis and I met today to get all of our major MACOS tasks written down and think though our current priorities.  I made an effort to organize our thoughts on the [MACOS confluence page](https://wiki.jpl.nasa.gov/x/y938Mw).  I will keep a different version on the other network with project specific priorities too.  I think Dave might not have access to the internal confluence page right now.  There is a fancy exported PDF attached.  Please let us know your thoughts when you have some time.  I don't expect that we will be able to have a meeting with all of us anytime soon.  If you can reply with your brief thoughts, maybe we can have a quick email chain conversation about the following 3 questions/first tasks:
 
