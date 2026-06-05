@@ -10,9 +10,9 @@ My general approach is to test this procedure on a mirrored copy of the repo bef
 
 ## Questions
 * Do I need to do step 2 above or has the ``<target>`` branch already done this?
-``    -- From Scott:  I do not think you need to do this step.  The ``<target>`` branch compiles without npsol by default.  However, the npsol source code IS in the branch under macos_f90/npsol/ and needs to be removed.  If one tells the makefile to use npsol, it will look for it there, but the user has to supply the code.  (without npsol, John Lou's prescription-line optimizer commands will not work, but Luis and Dave are actively working on a replacement for npson so the commands will work again)``
+``-- From Scott:  I do not think you need to do this step.  The ``<target>`` branch compiles without npsol by default.  However, the npsol source code IS in the branch under macos_f90/npsol/ and needs to be removed.  If one tells the makefile to use npsol, it will look for it there, but the user has to supply the code.  (without npsol, John Lou's prescription-line optimizer commands will not work, but Luis and Dave are actively working on a replacement for npson so the commands will work again)``
 * Is the ``<target>`` branch ``opt-dev``?
-''   -- From Scott:  Per Luis and my perspective, yes.''
+``-- From Scott:  Per Luis and my perspective, yes.``
 
 ## Procedure (in-work)
 1. Locally create a mirror copy of the existing private ``macos`` repository called ``macos_tmp`` via https://docs.github.com/en/repositories/creating-and-managing-repositories/duplicating-a-repository
