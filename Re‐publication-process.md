@@ -15,4 +15,6 @@ Plan:
 8. Tag https://github.com/nasa-jpl/macos/commit/1a2e723de917431cbc8f555b7175c16eea3e7547 as 3.38.0 and add note to tag that the change in https://github.com/nasa-jpl/macos/commit/708460f669d6739ca3c2d843ec7d411e6e63a68c was technically done in 3.38.0 but couldn't be included here because of merge semantics
 9. Tag ``main`` as 4.0.0? (AK note: I think we should wait to tag 4.0.0 until MACOS_resources is merged in)
 10. Delete all other branches, leaving only `main`
-11. Make repo public
+11. Make new `dev` branch (from `main`)
+12. Set up branch protection rules so that only project maintainers can merge into `dev` and `main`
+13. Make repo public
