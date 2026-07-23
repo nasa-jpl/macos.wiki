@@ -16,5 +16,6 @@ Plan:
 9. Tag ``main`` as 4.0.0? (AK note: I think we should wait to tag 4.0.0 until MACOS_resources is merged in)
 10. Delete all other branches, leaving only `main`
 11. Make new `dev` branch (from `main`)
-12. Set up branch protection rules so that only project maintainers can merge into `dev` and `main`
-13. Make repo public
+12. Split out developer files (yes on `dev`, remove from `main`). See DCR 7/22 email or https://github.com/nasa-jpl/macos/blob/sls-dev/DEV_FILES.md
+13. Set up branch protection rules so that only project maintainers can merge into `dev` and `main`
+14. Make repo public
