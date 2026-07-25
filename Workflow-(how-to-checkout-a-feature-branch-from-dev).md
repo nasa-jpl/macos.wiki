@@ -4,7 +4,7 @@ git checkout -b myFeature dev
 git commit -am "Your message"
 >Now merge your changes to dev without a fast-forward
 
-git checkout dev
+git checkout dev\n
 git merge --no-ff myFeature
 > Now push the changes to the server
 
