@@ -8,5 +8,5 @@ git checkout dev\
 git merge --no-ff myFeature
 > Now push the changes to the server
 
-git push origin dev
+git push origin dev\
 git push origin myFeature
