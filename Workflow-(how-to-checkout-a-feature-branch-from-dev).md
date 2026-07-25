@@ -10,5 +10,3 @@ git merge --no-ff myFeature
 
 git push origin dev
 git push origin myFeature
-
-(somebody please format this better to show the commands different than the comments)
