@@ -1,7 +1,7 @@
 git checkout -b myFeature dev
 > Creates the myFeature branch off dev. Do your work and then
 
-git commit -am "Your message"
+git commit -m "Your message"
 >Now merge your changes to dev without a fast-forward
 
 git checkout dev\
