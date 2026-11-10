@@ -1,4 +1,4 @@
-1. Archive macos and MACOS_resources repos:
+## 1. Archive macos and MACOS_resources repos:
 
 **macos**:
 ```
@@ -18,7 +18,7 @@ git bundle verify MACOS_resources.bundle
 
 Move these directories to an archival location.
 
-2. Rewrite history
+## 2. Rewrite history
 
 **macos**
 
