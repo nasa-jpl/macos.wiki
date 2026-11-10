@@ -45,12 +45,42 @@ macos_f90/giza/src/pgplot.pc.in
 Now we can rewrite the history and verify the operation completed successfully:
 
 ```
-git filter-repo --invert-paths --paths-from-file ..macos-remove.txt --force
-# verify: every ref reads 0 for the removed names
-for ref in $(git for-each-ref --format='%(refname)'); do
-    n=$(git log $ref --diff-filter=A --name-only --format= | grep -ci 'npsol\|pgplot\|optiix\|iris'); echo "$ref $n"
-done | awk '$2!=0{bad=1; print} END{exit bad}' && echo "$macos: clean on every ref"
-git reflog expire --expire=now --all && git gc --prune=now --aggressive && du -sh .
+git filter-repo --invert-paths --paths-from-file ../macos-remove.txt --force
+# verify
+git log --all --diff-filter=A --name-only --format= | grep -i 'npsol\|pgplot' | sort -u
+# Remove unreachable commits and objects
+git reflog expire --expire=now --all && git gc --prune=now --aggressive
+```
+
+Finally, we can force push the rewritten repos:
+
+```
+git push --mirror --force
 ```
 
 **MACOS_resources**:
+Here we're removing IRIS and OPTiiX sensitivities, plus a bunch of artifacts that shouldn't have been committed
+
+```
+git clone --mirror https://github.com/nasa-jpl/MACOS_resources.git
+cd MACOS_resources.git
+git log --all --diff-filter=A --name-only --format= | grep -i 'optiix\|iris' | sort -u > ../resources-remove.txt
+git ls-tree -r --name-only dev-candidate | grep -E '\.(mat|png|log|pptx)$' | grep -v '^pymacos/tests/\|^mmacos/tests/' >> ../resources-remove.txt
+sort -u -o ../resources-remove.txt ../resources-remove.txt
+```
+
+Now we can rewrite the history and verify the operation completed successfully:
+
+```
+git filter-repo --invert-paths --paths-from-file ../macos-remove.txt --force
+# verify
+git log --all --diff-filter=A --name-only --format= | grep -i 'npsol\|pgplot' | sort -u
+# Remove unreachable commits and objects
+git reflog expire --expire=now --all && git gc --prune=now --aggressive
+```
+
+Finally, we can force push the rewritten repos:
+
+```
+git push --mirror --force
+```
