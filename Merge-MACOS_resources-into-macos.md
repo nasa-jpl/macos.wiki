@@ -21,6 +21,7 @@ Move these directories to an archival location.
 2. Rewrite history
 
 **macos**
+
 Here we need to remove npsol files that were hiding in a different location in the repo that weren't removed the last time this operation was performed. We've also elected to remove all pgplot files as part of this operation.
 ```
 git clone --mirror https://github.com/nasa-jpl/macos.git
@@ -58,7 +59,8 @@ Finally, we can force push the rewritten repos:
 git push --mirror --force
 ```
 
-**MACOS_resources**:
+**MACOS_resources**
+
 Here we're removing IRIS and OPTiiX sensitivities, plus a bunch of artifacts that shouldn't have been committed
 
 ```
