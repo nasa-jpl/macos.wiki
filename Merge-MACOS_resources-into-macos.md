@@ -57,9 +57,10 @@ git log --all --diff-filter=A --name-only --format= | grep -I 'optiix\|iris' | s
 git reflog expire --expire=now --all && git gc --prune=now --aggressive
 ```
 
-Finally, we can force push the rewritten repos:
+Finally, we can force push the rewritten repos, but first we need to add a remote:
 
 ```
+git remote add origin https://github.com/nasa-jpl/macos.git
 git push --mirror --force
 ```
 
