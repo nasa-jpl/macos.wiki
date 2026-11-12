@@ -95,5 +95,6 @@ git reflog expire --expire=now --all && git gc --prune=now --aggressive
 Finally, we can force push the rewritten repos:
 
 ```
+git remote add origin https://github.com/nasa-jpl/MACOS_resources.git
 git push --mirror --force
 ```
