@@ -116,3 +116,10 @@ git merge --ff-only dev-candidate
 git push -u origin dev
 git branch -d dev-candidate
 ```
+
+END OF WORK PERFORMED
+***
+
+I'm now stuck. History is rewritten and verified clean. dev-candidate has been merged into dev on both macos and MACOS_resources. We need to merge dev into main on MACOS_resources but there are merge conflicts I don't know how to resolve. Dave - I think you need to have Claude help you here unless you know what to do yourself. 
+
+Once everything is good to go on MACOS_resources/main, I'll make an mr_merge branch off of macos/dev and migrate the contents of MACOS_resources/main to macos/mr_merge. Then we can archive MACOS_resources and focus on getting the whole suite running on macos/mr_merge, which will eventually be merged into macos/dev, and finally to macos/main with an extra commit to remove the collection of files identified in release-exclude.txt.
