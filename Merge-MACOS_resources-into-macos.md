@@ -42,6 +42,8 @@ macos_f90/giza/src/cpgplot.pc.in
 macos_f90/giza/src/giza-cpgplot.c
 macos_f90/giza/src/giza-pgplot.f90
 macos_f90/giza/src/pgplot.pc.in
+BRIEF_ccmac_iris_save_crash.md
+REPORT_iris_save_crash.md
 ```
 
 Now we can rewrite the history and verify the operation completed successfully:
