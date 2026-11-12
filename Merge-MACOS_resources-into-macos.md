@@ -104,3 +104,15 @@ Verify this worked by cloning the repo and running the following command:
 ```
 git log --all --no-renames --name-only --format= | grep -i 'npsol\|pgplot\|optiix\|iris' | sort -u
 ```
+
+## 3. Merge dev-candidate into dev
+
+First, complete a review on GitHub. Then,
+
+```
+git pull origin dev
+git checkout dev
+git merge dev-candidate
+git push -u origin dev
+git branch -d dev-candidate
+```
