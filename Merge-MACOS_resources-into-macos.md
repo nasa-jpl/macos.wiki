@@ -112,7 +112,7 @@ First, complete a review on GitHub. Then,
 ```
 git pull origin dev
 git checkout dev
-git merge dev-candidate
+git merge --ff-only dev-candidate
 git push -u origin dev
 git branch -d dev-candidate
 ```
