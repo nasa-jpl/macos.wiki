@@ -98,3 +98,9 @@ Finally, we can force push the rewritten repos:
 git remote add origin https://github.com/nasa-jpl/MACOS_resources.git
 git push --mirror --force
 ```
+
+Verify this worked by cloning the repo and running the following command:
+
+```
+git log --all --no-renames --name-only --format= | grep -i 'npsol\|pgplot\|optiix\|iris' | sort -u
+```
