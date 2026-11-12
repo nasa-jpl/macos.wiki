@@ -52,7 +52,7 @@ Now we can rewrite the history and verify the operation completed successfully:
 git filter-repo --invert-paths --paths-from-file ../macos-remove.txt --force
 # verify
 git log --all --diff-filter=A --name-only --format= | grep -i 'npsol\|pgplot' | sort -u
-git log --all --diff-filter=A --name-only --format= | grep -I 'optiix\|iris' | sort -u
+git log --all --diff-filter=A --name-only --format= | grep -i 'optiix\|iris' | sort -u
 # Remove unreachable commits and objects
 git reflog expire --expire=now --all && git gc --prune=now --aggressive
 ```
