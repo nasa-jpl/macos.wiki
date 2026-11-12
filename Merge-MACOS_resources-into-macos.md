@@ -64,6 +64,12 @@ git remote add origin https://github.com/nasa-jpl/macos.git
 git push --mirror --force
 ```
 
+Verify this worked by cloning the repo and running the following command:
+
+```
+git log --all --no-renames --name-only --format= | grep -i 'npsol\|pgplot\|optiix\|iris' | sort -u
+```
+
 **MACOS_resources**
 
 Here we're removing IRIS and OPTiiX sensitivities, plus a bunch of artifacts that shouldn't have been committed
