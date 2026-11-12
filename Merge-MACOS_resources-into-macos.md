@@ -117,7 +117,7 @@ git push -u origin dev
 git branch -d dev-candidate
 ```
 
-END OF WORK PERFORMED
+END OF WORK PERFORMED 11/11/2026
 ***
 
 I'm now stuck. History is rewritten and verified clean. dev-candidate has been merged into dev on both macos and MACOS_resources. We need to merge dev into main on MACOS_resources but there are merge conflicts I don't know how to resolve. Dave - I think you need to have Claude help you here unless you know what to do yourself. 
