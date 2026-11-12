@@ -27,6 +27,7 @@ Here we need to remove npsol files that were hiding in a different location in t
 git clone --mirror https://github.com/nasa-jpl/macos.git
 cd macos.git
 git log --all --diff-filter=A --name-only --format= | grep -i 'npsol\|pgplot' | sort -u > ../macos-remove.txt
+git log --all --diff-filter=A --name-only --format= | grep -i 'optiix\|iris' | sort -u > ../macos-remove.txt
 ```
 Note that giza includes some files that have pgplot in the name. Presumably these should remain, so they need to be removed from the macos-remove.txt file. The files that were excluded from this operation are
 
@@ -49,6 +50,7 @@ Now we can rewrite the history and verify the operation completed successfully:
 git filter-repo --invert-paths --paths-from-file ../macos-remove.txt --force
 # verify
 git log --all --diff-filter=A --name-only --format= | grep -i 'npsol\|pgplot' | sort -u
+git log --all --diff-filter=A --name-only --format= | grep -I 'optiix\|iris' | sort -u
 # Remove unreachable commits and objects
 git reflog expire --expire=now --all && git gc --prune=now --aggressive
 ```
