@@ -196,6 +196,6 @@ I did my best to update `.gitattributes`, `.gitignore`, `DEV_FILES.md`, and `rel
 ## Postscript
 This is as far as I'm going to take things. It's up to the people who actually understand what's going on in the source code to take over from here. In my mind, the next steps are:
 
-1. Get everything building
+1. Luis to get everything building via cmake
 2. Consider cleaning up the repo a bit. There are a few (well, a lot) of things that seem like maybe they don't need to be in the repo. For example: `demo_session/` (many many Powerpoint presentations?) and `scratchpad/`. There may be some overlap in what is in `docs/` now too. 
 3. Consider moving the "dev branch only" artifacts to a `.dev` directory. The root directory of the repo is currently really really cluttered with Claude markdown artifacts and it's a bit hard to get your bearings because of the volume of files. This could simplify the release to main too: just remove everything in the `.dev` directory once you're on main and you're good to go?
